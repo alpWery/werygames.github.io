@@ -1,153 +1,307 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wery Games - Huemino</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wery Games | Mobile puzzle game studio</title>
+  <meta name="description" content="Wery Games is a mobile game studio making colorful, satisfying puzzle games for iOS. Discover Huemino, Sausage Dogs and 50+ more." />
+  <meta property="og:title" content="Wery Games | Mobile puzzle game studio" />
+  <meta property="og:description" content="Colorful, satisfying puzzle games for iOS. 59 games and counting." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.werygames.com/" />
+  <meta property="og:image" content="https://www.werygames.com/assets/wery_games_logo.jpeg" />
+  <meta name="theme-color" content="#1f8bff" />
+  <link rel="icon" href="assets/wery_games_logo.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="logo">
-                <img src="assets/wery_games_logo.jpeg" alt="Wery Games" class="logo-img">
-                <span>Wery Games</span>
-            </div>
-            <button class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#games">Games</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#support">Support</a></li>
-                <li><a href="privacy.html">Privacy</a></li>
-            </ul>
-        </div>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1>Welcome to Wery Games</h1>
-                <p>Crafting extraordinary gaming experiences since 2022</p>
-                <a href="#games" class="btn btn-primary">Explore Our Games</a>
-            </div>
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="assets/wery_games_logo.jpeg" alt="" width="36" height="36" />Wery Games</a>
+      <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+      <ul id="links">
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#about">Studio</a></li>
+        <li><a href="#support">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+      <a class="btn primary small" href="https://apps.apple.com/us/developer/wery-games-limited/id1644559204">App Store</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap">
+        <div>
+          <span class="kicker">Mobile game studio · Since 2022</span>
+          <h1>Puzzle games that are <span class="pop">hard to put down</span>.</h1>
+          <p class="lede">Wery Games makes colorful, satisfying puzzle games for iPhone and iPad. Simple rules, clever levels and the kind of "one more try" feeling that keeps players coming back.</p>
+          <div class="btns">
+            <a class="btn primary" href="#games">Explore our games</a>
+            <a class="btn ghost" href="#support">Get support</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>59</b><span>games released</span></div>
+            <div class="stat"><b>4.5★</b><span>Sausage Dogs, 3,600+ ratings</span></div>
+            <div class="stat"><b>2022</b><span>making games since</span></div>
+          </div>
         </div>
+        <div class="orbit" aria-label="Some of our games">
+          <div class="core"><img src="assets/wery_games_logo.jpeg" alt="Wery Games logo" width="200" height="200" /></div>
+          <a href="https://apps.apple.com/us/app/id6449735757" style="left:39.5%;top:0.5%;animation-delay:-0.0s" aria-label="Sausage Dogs on the App Store"><img src="assets/games/sausage-dogs.jpg" alt="" width="110" height="110" /></a>
+          <a href="https://apps.apple.com/us/app/id6769375269" style="left:67.1%;top:11.9%;animation-delay:-0.7s" aria-label="Huemino on the App Store"><img src="assets/games/huemino-color-fill-puzzle.jpg" alt="" width="110" height="110" /></a>
+          <a href="https://apps.apple.com/us/app/id6444849917" style="left:78.5%;top:39.5%;animation-delay:-1.4s" aria-label="Number Web on the App Store"><img src="assets/games/number-web.jpg" alt="" width="110" height="110" /></a>
+          <a href="https://apps.apple.com/us/app/id6444154652" style="left:67.1%;top:67.1%;animation-delay:-2.1s" aria-label="Colors Web: Connect Tiles on the App Store"><img src="assets/games/colors-web-connect-tiles.jpg" alt="" width="110" height="110" /></a>
+          <a href="https://apps.apple.com/us/app/id6473445556" style="left:39.5%;top:78.5%;animation-delay:-2.8s" aria-label="Hex Stacks on the App Store"><img src="assets/games/hex-stacks.jpg" alt="" width="110" height="110" /></a>
+          <a href="https://apps.apple.com/us/app/id6790558658" style="left:11.9%;top:67.1%;animation-delay:-3.5s" aria-label="Train Ride : Slide Puzzle on the App Store"><img src="assets/games/train-ride-slide-puzzle.jpg" alt="" width="110" height="110" /></a>
+          <a href="https://apps.apple.com/us/app/id6479017396" style="left:0.5%;top:39.5%;animation-delay:-4.2s" aria-label="Jelly Sorting Puzzle on the App Store"><img src="assets/games/jelly-sorting-puzzle.jpg" alt="" width="110" height="110" /></a>
+          <a href="https://apps.apple.com/us/app/id6738357838" style="left:11.9%;top:11.9%;animation-delay:-4.9s" aria-label="Mini Defence on the App Store"><img src="assets/games/mini-defence.jpg" alt="" width="110" height="110" /></a>
+        </div>
+      </div>
     </section>
 
-    <!-- Games Section -->
-    <section id="games" class="games">
-        <div class="container">
-            <h2>Our Games</h2>
-            <div class="games-grid">
-                <div class="game-card featured">
-                    <div class="game-image-wrapper">
-                        <img src="iknnn.png" alt="Huemino" class="game-image">
-                    </div>
-                    <div class="game-card-content">
-                        <span class="featured-badge">⭐ Featured</span>
-                        <h3>Huemino</h3>
-                        <p class="game-subtitle">Color Fill Puzzle</p>
-                        <div class="game-features">
-                            <span>📱 iOS</span>
-                            <span>🧩 Puzzle</span>
-                        </div>
-                        <p class="game-description">Connect colored blocks according to the numbers on the clues in this relaxing yet challenging brain teaser.</p>
-                        <a href="https://apps.apple.com/us/app/huemino-color-fill-puzzle/id6769375269" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
-                            <img src="iknnn.png" alt="Huemino" class="store-icon">
-                            Play Now
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="more-games">
-                <p>🎮 Discover all our games on the App Store</p>
-                <a href="https://apps.apple.com/sb/developer/wery-games-limited/id1644559204" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View All Games</a>
-            </div>
+    <section class="featured" id="featured">
+      <div class="wrap">
+        <div class="head reveal">
+          <span class="kicker">Featured</span>
+          <h2>Start with these</h2>
+          <p>Our newest release and our players' favourite.</p>
         </div>
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <div>
+              <span class="badge new">● New release</span>
+              <div class="top">
+                <img src="assets/games/huemino-color-fill-puzzle.jpg" alt="" width="64" height="64" />
+                <div><h3>Huemino</h3><span class="meta">Color fill puzzle · iOS</span></div>
+              </div>
+              <p>Fill the grid by connecting colored blocks. Each clue tells you how many neighbours to fill. Relaxing at first, properly tricky in Extreme mode, with 200+ levels.</p>
+              <a class="btn primary small" href="https://apps.apple.com/us/app/id6769375269">Get it on the App Store</a>
+            </div>
+            <div class="shot"><img src="assets/games/huemino-shot2.jpg" alt="Huemino screenshot showing difficulty levels" width="180" height="390" loading="lazy" /></div>
+          </article>
+          <article class="feature reveal">
+            <div>
+              <span class="badge">★ 4.5 from 3,600+ ratings</span>
+              <div class="top">
+                <img src="assets/games/sausage-dogs.jpg" alt="" width="64" height="64" />
+                <div><h3>Sausage Dogs</h3><span class="meta">Untangle puzzle · iOS</span></div>
+              </div>
+              <p>The world's longest dogs got themselves into a knot. Tap them in the right order to untangle every pup, from a single dog to wonderfully messy piles.</p>
+              <a class="btn primary small" href="https://apps.apple.com/us/app/id6449735757">Get it on the App Store</a>
+            </div>
+            <div class="shot"><img src="assets/games/sausage-dogs-shot0.jpg" alt="Sausage Dogs screenshot with tangled dogs" width="180" height="320" loading="lazy" /></div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2>About Wery Games</h2>
-            <div class="about-content">
-                <p>We are a passionate team of game developers dedicated to creating engaging and innovative gaming experiences. Our mission is to bring joy and entertainment to gamers worldwide through quality games.</p>
-                <div class="values">
-                    <div class="value-item">
-                        <h3>Innovation</h3>
-                        <p>We constantly push the boundaries of game design and technology.</p>
-                    </div>
-                    <div class="value-item">
-                        <h3>Quality</h3>
-                        <p>Every game is crafted with attention to detail and passion.</p>
-                    </div>
-                    <div class="value-item">
-                        <h3>Community</h3>
-                        <p>We value our players and listen to their feedback.</p>
-                    </div>
-                </div>
-            </div>
+    <section id="games">
+      <div class="wrap">
+        <div class="head reveal">
+          <span class="kicker">All games</span>
+          <h2>59 games and counting</h2>
+          <p>Sorting, matching, untangling, stacking and more. Every one of them is free to play on the App Store.</p>
         </div>
+        <div class="catalog-bar">
+          <label class="search" aria-label="Search games">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+            <input type="search" id="q" placeholder="Search games, e.g. jelly" autocomplete="off" />
+          </label>
+          <span class="count" id="count" aria-live="polite"></span>
+        </div>
+        <div class="games" id="grid">
+          <a class="game" href="https://apps.apple.com/us/app/id6470026109" data-name="cloth sorting"><div class="icon"><img src="assets/games/cloth-sorting.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Cloth Sorting</h3><small>2026</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6790558658" data-name="train ride : slide puzzle"><div class="icon"><img src="assets/games/train-ride-slide-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Train Ride : Slide Puzzle</h3><small>2026</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6769375269" data-name="huemino"><div class="icon"><img src="assets/games/huemino-color-fill-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Huemino</h3><small>2026</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6736884326" data-name="domino drop match"><div class="icon"><img src="assets/games/domino-drop-match.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Domino Drop Match</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6738357838" data-name="mini defence"><div class="icon"><img src="assets/games/mini-defence.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Mini Defence</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6738041441" data-name="vending match puzzle"><div class="icon"><img src="assets/games/vending-match-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Vending Match Puzzle</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6737277700" data-name="cargo jam!"><div class="icon"><img src="assets/games/cargo-jam.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Cargo Jam!</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6736360552" data-name="route masters!"><div class="icon"><img src="assets/games/route-masters.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Route Masters!</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6736360534" data-name="fit shape puzzle!"><div class="icon"><img src="assets/games/fit-shape-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Fit Shape Puzzle!</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6736360401" data-name="jelly layer match"><div class="icon"><img src="assets/games/jelly-layer-match.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Jelly Layer Match</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6698877830" data-name="aqua link!"><div class="icon"><img src="assets/games/aqua-link.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Aqua Link!</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6670621377" data-name="splash match 3d"><div class="icon"><img src="assets/games/splash-match-3d.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Splash Match 3D</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6670574711" data-name="domino jam puzzle"><div class="icon"><img src="assets/games/domino-jam-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Domino Jam Puzzle</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6670402757" data-name="tangled tentacles"><div class="icon"><img src="assets/games/tangled-tentacles.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Tangled Tentacles</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6670172865" data-name="ice cream fridge jam"><div class="icon"><img src="assets/games/ice-cream-fridge-jam.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Ice Cream Fridge Jam</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6651859804" data-name="shoppin out"><div class="icon"><img src="assets/games/shoppin-out.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Shoppin Out</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6636480793" data-name="jelly links"><div class="icon"><img src="assets/games/jelly-links.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Jelly Links</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6615082905" data-name="domino unpuzzle"><div class="icon"><img src="assets/games/domino-unpuzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Domino Unpuzzle</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6575367076" data-name="charging station puzzle" data-more><div class="icon"><img src="assets/games/charging-station-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Charging Station Puzzle</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6514313476" data-name="car loading puzzle" data-more><div class="icon"><img src="assets/games/car-loading-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Car Loading Puzzle</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6523433009" data-name="gear jam puzzle" data-more><div class="icon"><img src="assets/games/gear-jam-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Gear Jam Puzzle</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6504876568" data-name="release and merge" data-more><div class="icon"><img src="assets/games/release-and-merge.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Release and Merge</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6504414130" data-name="trucks jam" data-more><div class="icon"><img src="assets/games/trucks-jam.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Trucks Jam</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6504228754" data-name="gear gear" data-more><div class="icon"><img src="assets/games/gear-gear.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Gear Gear</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6502640637" data-name="coin sort 10" data-more><div class="icon"><img src="assets/games/coin-sort-10.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Coin Sort 10</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6502639957" data-name="let them pass" data-more><div class="icon"><img src="assets/games/let-them-pass.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Let Them Pass</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6502640849" data-name="fold tiles" data-more><div class="icon"><img src="assets/games/fold-tiles.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Fold Tiles</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6499455261" data-name="circle match puzzle" data-more><div class="icon"><img src="assets/games/circle-match-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Circle Match Puzzle</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6497951169" data-name="slide match three" data-more><div class="icon"><img src="assets/games/slide-match-three.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Slide Match Three</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6497951215" data-name="jelly cubes match" data-more><div class="icon"><img src="assets/games/jelly-cubes-match.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Jelly Cubes Match</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6497229579" data-name="hexagon fit match" data-more><div class="icon"><img src="assets/games/hexagon-fit-match.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Hexagon Fit Match</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6479398356" data-name="blocks match puzzle" data-more><div class="icon"><img src="assets/games/blocks-match-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Blocks Match Puzzle</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6479360617" data-name="word tile web" data-more><div class="icon"><img src="assets/games/word-tile-web.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Word Tile Web</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6478498012" data-name="blocks out puzzle" data-more><div class="icon"><img src="assets/games/blocks-out-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Blocks Out Puzzle</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6479017396" data-name="jelly sorting puzzle" data-more><div class="icon"><img src="assets/games/jelly-sorting-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Jelly Sorting Puzzle</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6478526501" data-name="colors fit match" data-more><div class="icon"><img src="assets/games/colors-fit-match.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Colors Fit Match</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6477198590" data-name="cocktail master puzzle" data-more><div class="icon"><img src="assets/games/cocktail-master-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Cocktail Master Puzzle</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6477198666" data-name="serve the cakes" data-more><div class="icon"><img src="assets/games/serve-the-cakes.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Serve the Cakes</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6475772745" data-name="hex to hex puzzle" data-more><div class="icon"><img src="assets/games/hex-to-hex-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Hex to Hex Puzzle</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6475772720" data-name="merge to buy" data-more><div class="icon"><img src="assets/games/merge-to-buy.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Merge to Buy</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6474762662" data-name="slide match kingdom" data-more><div class="icon"><img src="assets/games/slide-match-kingdom.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Slide Match Kingdom</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6474684354" data-name="make the cake 3d" data-more><div class="icon"><img src="assets/games/make-the-cake-3d.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Make the Cake 3D</h3><small>2024</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6473445556" data-name="hex stacks" data-more><div class="icon"><img src="assets/games/hex-stacks.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Hex Stacks</h3><small>2023</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6474018604" data-name="bang bang puzzle" data-more><div class="icon"><img src="assets/games/bang-bang-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Bang Bang Puzzle</h3><small>2023</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6472643143" data-name="worms of colors" data-more><div class="icon"><img src="assets/games/worms-of-colors.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Worms of Colors</h3><small>2023</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6471400578" data-name="slide match puzzle" data-more><div class="icon"><img src="assets/games/slide-match-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Slide Match Puzzle</h3><small>2023</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6471411879" data-name="let&#x27;em fly" data-more><div class="icon"><img src="assets/games/let-em-fly.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Let&#x27;em Fly</h3><small>2023</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6470921877" data-name="rubber band puzzle" data-more><div class="icon"><img src="assets/games/rubber-band-puzzle.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Rubber Band Puzzle</h3><small>2023</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6463604773" data-name="same numbers match" data-more><div class="icon"><img src="assets/games/same-numbers-match.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Same Numbers Match</h3><small>2023</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6463604663" data-name="building sort" data-more><div class="icon"><img src="assets/games/building-sort.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Building Sort</h3><small>2023</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6449735757" data-name="sausage dogs" data-more><div class="icon"><img src="assets/games/sausage-dogs.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Sausage Dogs</h3><small>2023</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6449963120" data-name="trains out 3d" data-more><div class="icon"><img src="assets/games/trains-out-3d.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Trains Out 3D</h3><small>2023</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6449972716" data-name="fill the hole asmr" data-more><div class="icon"><img src="assets/games/fill-the-hole-asmr.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Fill The Hole ASMR</h3><small>2023</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6449453444" data-name="make 10 cubes" data-more><div class="icon"><img src="assets/games/make-10-cubes.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Make 10 Cubes</h3><small>2023</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id1662371821" data-name="tap n pull" data-more><div class="icon"><img src="assets/games/tap-n-pull.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Tap n Pull</h3><small>2023</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id1662371646" data-name="neon clicker" data-more><div class="icon"><img src="assets/games/neon-clicker.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Neon Clicker</h3><small>2023</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id1662371838" data-name="pipes and marbles" data-more><div class="icon"><img src="assets/games/pipes-and-marbles.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Pipes and Marbles</h3><small>2023</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6444849917" data-name="number web" data-more><div class="icon"><img src="assets/games/number-web.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Number Web</h3><small>2022</small></a>
+          <a class="game" href="https://apps.apple.com/us/app/id6444154652" data-name="colors web: connect tiles" data-more><div class="icon"><img src="assets/games/colors-web-connect-tiles.jpg" alt="" width="150" height="150" loading="lazy" /></div><h3>Colors Web: Connect Tiles</h3><small>2022</small></a>
+        </div>
+        <p class="empty" id="empty" hidden>No games match that search.</p>
+        <div class="more"><button class="btn ghost" id="showall" type="button">Show all games</button></div>
+      </div>
     </section>
 
-    <!-- Support Section -->
-    <section id="support" class="support">
-        <div class="container">
-            <h2>Support &amp; Contact</h2>
-            <div class="support-container">
-                <div class="support-info">
-                    <h3>Need Help?</h3>
-                    <p>Have questions about our games or experiencing issues? Fill out the form and our support team will get back to you as soon as possible.</p>
-                    <div class="contact-info">
-                        <p><strong>Email:</strong> <a href="mailto:alp@wery.co">alp@wery.co</a></p>
-                        <p><strong>Response Time:</strong> 24-48 hours</p>
-                    </div>
-                </div>
-                <form class="support-form" id="supportForm">
-                    <div class="form-group">
-                        <label for="name">Full Name *</label>
-                        <input type="text" id="name" name="name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email Address *</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="game">Game Title</label>
-                        <select id="game" name="game">
-                            <option value="">Select a game...</option>
-                            <option value="Huemino">Huemino</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="subject">Subject *</label>
-                        <input type="text" id="subject" name="subject" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Message *</label>
-                        <textarea id="message" name="message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
-                </form>
-            </div>
+    <section class="about" id="about">
+      <div class="wrap">
+        <div class="head reveal">
+          <span class="kicker">The studio</span>
+          <h2>Puzzles first, always</h2>
+          <p>We prototype lots of ideas and keep the ones that make people smile. Most of our games start from one simple question: what would feel great to tap, drag or sort?</p>
+          <p>Have an idea, a partnership or a publishing question? <a href="mailto:alp@wery.co" style="color:var(--blue);font-weight:600">alp@wery.co</a></p>
         </div>
+        <div class="pillars">
+          <div class="pillar reveal"><span class="ic" style="background:#e3f0ff" aria-hidden="true">🧩</span><div><h3>Easy to learn</h3><p>Every game has rules you understand in seconds, then levels that keep surprising you.</p></div></div>
+          <div class="pillar reveal"><span class="ic" style="background:#fff4d6" aria-hidden="true">✨</span><div><h3>Satisfying to play</h3><p>Bright colors, smooth animations and soft feedback make every move feel good.</p></div></div>
+          <div class="pillar reveal"><span class="ic" style="background:#e2f9f2" aria-hidden="true">💬</span><div><h3>Shaped by players</h3><p>We read reviews and support messages and keep improving our games after launch.</p></div></div>
+        </div>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2022-2026 Wery Games. All rights reserved.</p>
-            <p><a href="privacy.html">Privacy Policy</a></p>
+    <section class="support" id="support">
+      <div class="wrap">
+        <div>
+          <div class="head">
+            <span class="kicker" style="color:var(--sun)">Support</span>
+            <h2>Need a hand?</h2>
+            <p>Stuck on a level, found a bug or have a question about a purchase? Send us a message and we'll get back to you.</p>
+          </div>
+          <div class="contact-list">
+            <div><small>Email</small><a href="mailto:alp@wery.co">alp@wery.co</a></div>
+            <div><small>Response time</small><span style="color:#fff;font-weight:600">Usually within 24–48 hours</span></div>
+            <div><small>Privacy</small><a href="privacy.html">Read our privacy policy</a></div>
+          </div>
         </div>
-    </footer>
+        <form class="support-form" id="supportForm">
+          <div class="row2">
+            <label>Your name<input type="text" id="name" name="name" required autocomplete="name" /></label>
+            <label>Email<input type="email" id="email" name="email" required autocomplete="email" /></label>
+          </div>
+          <label>Game
+            <select id="game" name="game">
+              <option value="">Select a game…</option>
+              <option>Aqua Link!</option>
+              <option>Bang Bang Puzzle</option>
+              <option>Blocks Match Puzzle</option>
+              <option>Blocks Out Puzzle</option>
+              <option>Building Sort</option>
+              <option>Car Loading Puzzle</option>
+              <option>Cargo Jam!</option>
+              <option>Charging Station Puzzle</option>
+              <option>Circle Match Puzzle</option>
+              <option>Cloth Sorting</option>
+              <option>Cocktail Master Puzzle</option>
+              <option>Coin Sort 10</option>
+              <option>Colors Fit Match</option>
+              <option>Colors Web: Connect Tiles</option>
+              <option>Domino Drop Match</option>
+              <option>Domino Jam Puzzle</option>
+              <option>Domino Unpuzzle</option>
+              <option>Fill The Hole ASMR</option>
+              <option>Fit Shape Puzzle!</option>
+              <option>Fold Tiles</option>
+              <option>Gear Gear</option>
+              <option>Gear Jam Puzzle</option>
+              <option>Hex Stacks</option>
+              <option>Hex to Hex Puzzle</option>
+              <option>Hexagon Fit Match</option>
+              <option>Huemino</option>
+              <option>Ice Cream Fridge Jam</option>
+              <option>Jelly Cubes Match</option>
+              <option>Jelly Layer Match</option>
+              <option>Jelly Links</option>
+              <option>Jelly Sorting Puzzle</option>
+              <option>Let Them Pass</option>
+              <option>Let&#x27;em Fly</option>
+              <option>Make 10 Cubes</option>
+              <option>Make the Cake 3D</option>
+              <option>Merge to Buy</option>
+              <option>Mini Defence</option>
+              <option>Neon Clicker</option>
+              <option>Number Web</option>
+              <option>Pipes and Marbles</option>
+              <option>Release and Merge</option>
+              <option>Route Masters!</option>
+              <option>Rubber Band Puzzle</option>
+              <option>Same Numbers Match</option>
+              <option>Sausage Dogs</option>
+              <option>Serve the Cakes</option>
+              <option>Shoppin Out</option>
+              <option>Slide Match Kingdom</option>
+              <option>Slide Match Puzzle</option>
+              <option>Slide Match Three</option>
+              <option>Splash Match 3D</option>
+              <option>Tangled Tentacles</option>
+              <option>Tap n Pull</option>
+              <option>Train Ride : Slide Puzzle</option>
+              <option>Trains Out 3D</option>
+              <option>Trucks Jam</option>
+              <option>Vending Match Puzzle</option>
+              <option>Word Tile Web</option>
+              <option>Worms of Colors</option>
+            </select>
+          </label>
+          <label>Subject<input type="text" id="subject" name="subject" required /></label>
+          <label>Message<textarea id="message" name="message" rows="5" required></textarea></label>
+          <button type="submit" class="btn primary">Send message</button>
+          <p class="form-note" id="formNote">This opens your email app with the message filled in, ready to send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
 
-    <script src="script.js"></script>
+  <footer>
+    <div class="wrap">
+      <span>© 2022–<span id="year">2026</span> Wery Games Limited</span>
+      <nav aria-label="Footer">
+        <a href="#games">Games</a>
+        <a href="#support">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://apps.apple.com/us/developer/wery-games-limited/id1644559204">App Store</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

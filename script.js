@@ -1,92 +1,71 @@
-// Handle form submission
-document.getElementById('supportForm').addEventListener('submit', function(e) {
-    e.preventDefault();
-    
-    // Get form values
-    const name = document.getElementById('name').value;
-    const email = document.getElementById('email').value;
-    const game = document.getElementById('game').value;
-    const subject = document.getElementById('subject').value;
-    const message = document.getElementById('message').value;
-    
-    // Create mailto link
-    const mailtoLink = `mailto:alp@wery.co?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(
-        `Name: ${name}\nEmail: ${email}\nGame: ${game}\n\nMessage:\n${message}`
-    )}`;
-    
-    // Open email client
-    window.location.href = mailtoLink;
-    
-    // Show success message
-    showNotification('Your message will open in your email client!');
-    
-    // Reset form
-    this.reset();
-});
+// Footer year
+const year = document.getElementById('year');
+if (year) year.textContent = new Date().getFullYear();
 
-// Notification function
-function showNotification(message) {
-    const notification = document.createElement('div');
-    notification.textContent = message;
-    notification.style.cssText = `
-        position: fixed;
-        top: 20px;
-        right: 20px;
-        background: #4caf50;
-        color: white;
-        padding: 1rem 1.5rem;
-        border-radius: 5px;
-        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-        z-index: 1000;
-        animation: slideIn 0.3s ease-out;
-    `;
-    
-    document.body.appendChild(notification);
-    
-    // Remove after 3 seconds
-    setTimeout(() => {
-        notification.style.animation = 'slideOut 0.3s ease-out';
-        setTimeout(() => notification.remove(), 300);
-    }, 3000);
+// Sticky nav border
+const nav = document.getElementById('nav');
+addEventListener('scroll', () => nav && nav.classList.toggle('scrolled', scrollY > 8), { passive: true });
+
+// Mobile menu
+const menu = document.getElementById('menu');
+const links = document.getElementById('links');
+if (menu && links) {
+  menu.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    menu.setAttribute('aria-expanded', open);
+  });
+  links.addEventListener('click', e => {
+    if (e.target.closest('a')) { links.classList.remove('open'); menu.setAttribute('aria-expanded', false); }
+  });
 }
 
-// Add animation styles
-const style = document.createElement('style');
-style.textContent = `
-    @keyframes slideIn {
-        from {
-            transform: translateX(400px);
-            opacity: 0;
-        }
-        to {
-            transform: translateX(0);
-            opacity: 1;
-        }
-    }
-    
-    @keyframes slideOut {
-        from {
-            transform: translateX(0);
-            opacity: 1;
-        }
-        to {
-            transform: translateX(400px);
-            opacity: 0;
-        }
-    }
-`;
-document.head.appendChild(style);
+// Reveal on scroll
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+} else {
+  document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+}
 
-// Smooth scroll behavior for anchor links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            target.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
-        }
+// Game catalog: search and show all
+const grid = document.getElementById('grid');
+if (grid) {
+  const cards = [...grid.querySelectorAll('.game')];
+  const q = document.getElementById('q');
+  const count = document.getElementById('count');
+  const empty = document.getElementById('empty');
+  const showAllBtn = document.getElementById('showall');
+  let showAll = false;
+
+  function update() {
+    const term = q.value.trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(c => {
+      const match = !term || c.dataset.name.includes(term);
+      const hiddenByLimit = !term && !showAll && c.hasAttribute('data-more');
+      const show = match && !hiddenByLimit;
+      c.hidden = !show;
+      if (match) visible++;
     });
-});
+    count.textContent = term ? `${visible} of ${cards.length} games` : `${cards.length} games`;
+    empty.hidden = visible > 0;
+    showAllBtn.parentElement.hidden = !!term || showAll;
+  }
+  q.addEventListener('input', update);
+  showAllBtn.addEventListener('click', () => { showAll = true; update(); });
+  update();
+}
+
+// Support form: opens the visitor's email app with the message filled in
+const form = document.getElementById('supportForm');
+if (form) {
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value;
+    const body = `Name: ${v('name')}\nEmail: ${v('email')}\nGame: ${v('game') || '-'}\n\n${v('message')}`;
+    location.href = `mailto:alp@wery.co?subject=${encodeURIComponent(v('subject'))}&body=${encodeURIComponent(body)}`;
+    document.getElementById('formNote').textContent = 'Your email app should open now. If it doesn’t, write to us at alp@wery.co.';
+  });
+}

@@ -1,20 +1,533 @@
 [
-  {
-    "id": 1,
-    "name": "Court Collector : Idle Clicker",
-    "category": "Idle Clicker",
-    "description": "Build your tennis legacy from the baseline to the grand slam. Tap to earn points, unlock upgrades, expand your racket empire, and dominate the courts in this exciting idle clicker adventure.",
-    "link": "https://apps.apple.com/us/app/court-collector-idle-clicker/id6821878642",
-    "icon": "App_Store.png",
-    "platform": "iOS"
-  },
-  {
-    "id": 2,
-    "name": "Huemino",
-    "category": "Puzzle",
-    "description": "Looking for a relaxing yet challenging brain teaser? Welcome to Huemino!\n\nThe rule is simple: Connect the colored blocks based on the numbers provided. The number on each clue indicates how many adjacent blocks need to be filled.",
-    "link": "https://apps.apple.com/us/app/huemino-color-fill-puzzle/id6769375269",
-    "icon": "iknnn.png",
-    "platform": "iOS"
-  }
+ {
+  "name": "Cloth Sorting",
+  "genre": "Puzzle",
+  "year": 2026,
+  "icon": "assets/games/cloth-sorting.jpg",
+  "url": "https://apps.apple.com/us/app/id6470026109",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Train Ride : Slide Puzzle",
+  "genre": "Puzzle",
+  "year": 2026,
+  "icon": "assets/games/train-ride-slide-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6790558658",
+  "rating": null,
+  "ratings": 2
+ },
+ {
+  "name": "Huemino",
+  "genre": "Puzzle",
+  "year": 2026,
+  "icon": "assets/games/huemino-color-fill-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6769375269",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Domino Drop Match",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/domino-drop-match.jpg",
+  "url": "https://apps.apple.com/us/app/id6736884326",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Mini Defence",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/mini-defence.jpg",
+  "url": "https://apps.apple.com/us/app/id6738357838",
+  "rating": null,
+  "ratings": 2
+ },
+ {
+  "name": "Vending Match Puzzle",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/vending-match-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6738041441",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Cargo Jam!",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/cargo-jam.jpg",
+  "url": "https://apps.apple.com/us/app/id6737277700",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Route Masters!",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/route-masters.jpg",
+  "url": "https://apps.apple.com/us/app/id6736360552",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Fit Shape Puzzle!",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/fit-shape-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6736360534",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Jelly Layer Match",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/jelly-layer-match.jpg",
+  "url": "https://apps.apple.com/us/app/id6736360401",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Aqua Link!",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/aqua-link.jpg",
+  "url": "https://apps.apple.com/us/app/id6698877830",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Splash Match 3D",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/splash-match-3d.jpg",
+  "url": "https://apps.apple.com/us/app/id6670621377",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Domino Jam Puzzle",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/domino-jam-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6670574711",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Tangled Tentacles",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/tangled-tentacles.jpg",
+  "url": "https://apps.apple.com/us/app/id6670402757",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Ice Cream Fridge Jam",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/ice-cream-fridge-jam.jpg",
+  "url": "https://apps.apple.com/us/app/id6670172865",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Shoppin Out",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/shoppin-out.jpg",
+  "url": "https://apps.apple.com/us/app/id6651859804",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Jelly Links",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/jelly-links.jpg",
+  "url": "https://apps.apple.com/us/app/id6636480793",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Domino Unpuzzle",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/domino-unpuzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6615082905",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Charging Station Puzzle",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/charging-station-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6575367076",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Car Loading Puzzle",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/car-loading-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6514313476",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Gear Jam Puzzle",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/gear-jam-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6523433009",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Release and Merge",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/release-and-merge.jpg",
+  "url": "https://apps.apple.com/us/app/id6504876568",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Trucks Jam",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/trucks-jam.jpg",
+  "url": "https://apps.apple.com/us/app/id6504414130",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Gear Gear",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/gear-gear.jpg",
+  "url": "https://apps.apple.com/us/app/id6504228754",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Coin Sort 10",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/coin-sort-10.jpg",
+  "url": "https://apps.apple.com/us/app/id6502640637",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Let Them Pass",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/let-them-pass.jpg",
+  "url": "https://apps.apple.com/us/app/id6502639957",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Fold Tiles",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/fold-tiles.jpg",
+  "url": "https://apps.apple.com/us/app/id6502640849",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Circle Match Puzzle",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/circle-match-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6499455261",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Slide Match Three",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/slide-match-three.jpg",
+  "url": "https://apps.apple.com/us/app/id6497951169",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Jelly Cubes Match",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/jelly-cubes-match.jpg",
+  "url": "https://apps.apple.com/us/app/id6497951215",
+  "rating": null,
+  "ratings": 2
+ },
+ {
+  "name": "Hexagon Fit Match",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/hexagon-fit-match.jpg",
+  "url": "https://apps.apple.com/us/app/id6497229579",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Blocks Match Puzzle",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/blocks-match-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6479398356",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Word Tile Web",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/word-tile-web.jpg",
+  "url": "https://apps.apple.com/us/app/id6479360617",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Blocks Out Puzzle",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/blocks-out-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6478498012",
+  "rating": null,
+  "ratings": 1
+ },
+ {
+  "name": "Jelly Sorting Puzzle",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/jelly-sorting-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6479017396",
+  "rating": null,
+  "ratings": 1
+ },
+ {
+  "name": "Colors Fit Match",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/colors-fit-match.jpg",
+  "url": "https://apps.apple.com/us/app/id6478526501",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Cocktail Master Puzzle",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/cocktail-master-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6477198590",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Serve the Cakes",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/serve-the-cakes.jpg",
+  "url": "https://apps.apple.com/us/app/id6477198666",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Hex to Hex Puzzle",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/hex-to-hex-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6475772745",
+  "rating": null,
+  "ratings": 1
+ },
+ {
+  "name": "Merge to Buy",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/merge-to-buy.jpg",
+  "url": "https://apps.apple.com/us/app/id6475772720",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Slide Match Kingdom",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/slide-match-kingdom.jpg",
+  "url": "https://apps.apple.com/us/app/id6474762662",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Make the Cake 3D",
+  "genre": "Puzzle",
+  "year": 2024,
+  "icon": "assets/games/make-the-cake-3d.jpg",
+  "url": "https://apps.apple.com/us/app/id6474684354",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Hex Stacks",
+  "genre": "Puzzle",
+  "year": 2023,
+  "icon": "assets/games/hex-stacks.jpg",
+  "url": "https://apps.apple.com/us/app/id6473445556",
+  "rating": null,
+  "ratings": 2
+ },
+ {
+  "name": "Bang Bang Puzzle",
+  "genre": "Puzzle",
+  "year": 2023,
+  "icon": "assets/games/bang-bang-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6474018604",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Worms of Colors",
+  "genre": "Puzzle",
+  "year": 2023,
+  "icon": "assets/games/worms-of-colors.jpg",
+  "url": "https://apps.apple.com/us/app/id6472643143",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Slide Match Puzzle",
+  "genre": "Puzzle",
+  "year": 2023,
+  "icon": "assets/games/slide-match-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6471400578",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Let'em Fly",
+  "genre": "Puzzle",
+  "year": 2023,
+  "icon": "assets/games/let-em-fly.jpg",
+  "url": "https://apps.apple.com/us/app/id6471411879",
+  "rating": null,
+  "ratings": 1
+ },
+ {
+  "name": "Rubber Band Puzzle",
+  "genre": "Puzzle",
+  "year": 2023,
+  "icon": "assets/games/rubber-band-puzzle.jpg",
+  "url": "https://apps.apple.com/us/app/id6470921877",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Same Numbers Match",
+  "genre": "Puzzle",
+  "year": 2023,
+  "icon": "assets/games/same-numbers-match.jpg",
+  "url": "https://apps.apple.com/us/app/id6463604773",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Building Sort",
+  "genre": "Puzzle",
+  "year": 2023,
+  "icon": "assets/games/building-sort.jpg",
+  "url": "https://apps.apple.com/us/app/id6463604663",
+  "rating": null,
+  "ratings": 2
+ },
+ {
+  "name": "Sausage Dogs",
+  "genre": "Puzzle",
+  "year": 2023,
+  "icon": "assets/games/sausage-dogs.jpg",
+  "url": "https://apps.apple.com/us/app/id6449735757",
+  "rating": 4.5,
+  "ratings": 3612
+ },
+ {
+  "name": "Trains Out 3D",
+  "genre": "Puzzle",
+  "year": 2023,
+  "icon": "assets/games/trains-out-3d.jpg",
+  "url": "https://apps.apple.com/us/app/id6449963120",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Fill The Hole ASMR",
+  "genre": "Puzzle",
+  "year": 2023,
+  "icon": "assets/games/fill-the-hole-asmr.jpg",
+  "url": "https://apps.apple.com/us/app/id6449972716",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Make 10 Cubes",
+  "genre": "Puzzle",
+  "year": 2023,
+  "icon": "assets/games/make-10-cubes.jpg",
+  "url": "https://apps.apple.com/us/app/id6449453444",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Tap n Pull",
+  "genre": "Puzzle",
+  "year": 2023,
+  "icon": "assets/games/tap-n-pull.jpg",
+  "url": "https://apps.apple.com/us/app/id1662371821",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Neon Clicker",
+  "genre": "Puzzle",
+  "year": 2023,
+  "icon": "assets/games/neon-clicker.jpg",
+  "url": "https://apps.apple.com/us/app/id1662371646",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Pipes and Marbles",
+  "genre": "Puzzle",
+  "year": 2023,
+  "icon": "assets/games/pipes-and-marbles.jpg",
+  "url": "https://apps.apple.com/us/app/id1662371838",
+  "rating": null,
+  "ratings": 0
+ },
+ {
+  "name": "Number Web",
+  "genre": "Puzzle",
+  "year": 2022,
+  "icon": "assets/games/number-web.jpg",
+  "url": "https://apps.apple.com/us/app/id6444849917",
+  "rating": 4.3,
+  "ratings": 68
+ },
+ {
+  "name": "Colors Web: Connect Tiles",
+  "genre": "Puzzle",
+  "year": 2022,
+  "icon": "assets/games/colors-web-connect-tiles.jpg",
+  "url": "https://apps.apple.com/us/app/id6444154652",
+  "rating": 4.6,
+  "ratings": 41
+ }
 ]
